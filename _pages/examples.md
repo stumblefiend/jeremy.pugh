@@ -49,10 +49,12 @@ This page contains examples of content I've created. I've provided MHTML and PDF
 ---
 
 **1 year of experience**
+
 <!--
 *API*
 - Cloudflare - Load Balancer API [[MHTML](/assets/docs/api.mhtml) or [PDF](/assets/docs/api.pdf)]
 -->
+
 *Program Charters*
 - [New Relic Internal Platform Docs](/assets/docs/charter-internal-docs.pdf)
 - [New Relic ROKD workgroup](/assets/docs/rokd-charter.pdf)
