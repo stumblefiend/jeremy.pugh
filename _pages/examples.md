@@ -17,14 +17,14 @@ This page contains examples of content I've created. I've provided MHTML and PDF
 - [Reviewing content in a Google Drive](/google-drive.html)
 
 ---
-
+<!--
 **3 years of experience**
 
 *Public Incident Report* (I've authored over 200 incident reports, typically to individual Fortune 500 customers.)
 - [Cloudflare outage (posted by our CTO)](/assets/docs/incident-report.pdf)
 
 ---
-
+-->
 **2 years of experience**
 
 *Diagrams*
